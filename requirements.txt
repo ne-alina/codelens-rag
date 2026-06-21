@@ -1,0 +1,4 @@
+chromadb>=0.5.5
+numpy>=1.26.0
+sentence-transformers>=3.0.1
+streamlit>=1.36.0
